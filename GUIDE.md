@@ -101,6 +101,19 @@ Rà hết ảnh, bấm **Tải XML**, lưu thành `ai_images/boxes.xml`. Muốn 
 python scripts/label_ai.py --resume ai_images/boxes.xml
 ```
 
+Nếu PowerShell báo `UnicodeEncodeError` khi in tiếng Việt, dùng
+`python -X utf8 scripts/label_ai.py --resume ai_images/boxes.xml`.
+
+Kiểm tra bộ bài nộp và tạo ảnh xem nhanh các box đã lưu:
+
+```bash
+python -X utf8 scripts/validate_submission.py
+python -X utf8 scripts/preview_ai_boxes.py
+```
+
+Overlay nằm trong `out/ai_overlays/`. Kiểm tra tự động xác nhận số lượng,
+nhóm, hash ảnh và cấu trúc XML; độ sát vật của box vẫn cần rà trực quan.
+
 Gán xong mới đổi danh sách ảnh thì XML cũ sẽ không mở lại được, nên chốt ảnh trước khi gán.
 
 ## 4. Report ảnh AI và nộp

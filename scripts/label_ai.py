@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 import sys
+from urllib.parse import quote
 
 from PIL import Image
 
@@ -28,7 +29,7 @@ title = "Day17-ai-images"
 found = parse_xml(args.resume, title, sizes, ROAD) if args.resume else {name: [] for name in sizes}
 config = {"title": title, "classes": ROAD, "task": "genai", "images": [
     {"name": name, "group": "", "width": w, "height": h, "boxes": found[name],
-     "src": (ROOT / "ai_images" / name).as_uri()}
+     "src": "../ai_images/" + quote(name)}
     for name, (w, h) in sizes.items()
 ]}
 config["draft"] = hashlib.sha256(json.dumps(config).encode()).hexdigest()
@@ -36,4 +37,4 @@ template = (ROOT / "simkit/editor.html").read_text(encoding="utf-8")
 out = ROOT / "out/label_ai.html"
 out.parent.mkdir(exist_ok=True)
 out.write_text(template.replace("__DATA__", json.dumps(config).replace("<", "\\u003c")), encoding="utf-8")
-print(f"{len(sizes)} ảnh. Mở trong trình duyệt: {out}")
+print(f"{len(sizes)} ảnh. Mở trong trình duyệt: {out.relative_to(ROOT).as_posix()}")

@@ -1,0 +1,322 @@
+[
+  {
+    "file": "g1_01.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single wide dashcam photograph documenting a calm supervised school crossing on a residential street in Vietnam. Camera inside a stationary car. A white and blue passenger minibus is parked on the right side of the street, seen from behind and to the left. At the LEFT REAR CORNER of the bus, a schoolchild is caught mid walking step emerging into view from behind the bus onto a marked zebra crossing. The opaque rear corner of the bus visibly hides the child's right shoulder, right arm and trailing leg; head, left side of torso and leading leg are visible beside the bus edge. The child is not standing on the sidewalk and not at the bus door. A crossing guard stands well beyond the crossing with traffic stopped; a single parked sedan is further away. Quiet overcast daylight, ordinary documentary realism, realistic anatomy, coherent perspective, bus wheels on road. No incident, no captions, no labels, no boxes, no montage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "c979aeb8c4f80ce622a64fce1a721e33245f7c400f7b3c905ec6f07fbf495ece"
+  },
+  {
+    "file": "g1_02.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic natural documentary road safety training dataset image, single landscape dashcam frame from a stationary car, camera 1.6 metres high, Vietnamese residential street. Afternoon, yellow school bus parked on the right at a Vietnamese residential intersection. Child takes a walking step around the rear left corner toward the crossing, one shoulder and rear leg still occluded by the bus. The essential visual relationship is a child physically emerging from BEHIND the parked bus: the bus is between camera and part of the child's body. Child is on the ROAD crossing beside the bus corner, not standing on the sidewalk and not beside an open bus door. Calm supervised crossing with a crossing guard holding stopped traffic far behind; all vehicles stationary, ample clear distance, no incident. One ordinary sedan parked further away. Clear realistic silhouettes, correct proportions and wheels touching road. No collage, labels, bounding boxes, watermark or captions.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "76f7c5ad1e055e1a2e2e0a955cb3a0a1740099d69877425720b755d876c36cd1"
+  },
+  {
+    "file": "g1_03.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic natural documentary road safety training dataset image, single landscape dashcam frame from a stationary car, camera 1.6 metres high, Vietnamese residential street. Light drizzle, blue parked minibus on the left, side and rear visible. Child emerges around its right rear corner onto a zebra crossing, one side of body hidden by the bus, visible leading leg and face. The essential visual relationship is a child physically emerging from BEHIND the parked bus: the bus is between camera and part of the child's body. Child is on the ROAD crossing beside the bus corner, not standing on the sidewalk and not beside an open bus door. Calm supervised crossing with a crossing guard holding stopped traffic far behind; all vehicles stationary, ample clear distance, no incident. One ordinary sedan parked further away. Clear realistic silhouettes, correct proportions and wheels touching road. No collage, labels, bounding boxes, watermark or captions.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "559d309d1d877cc9c3df0b65c66ecfd60b79c97eb49881b096db395cf2ee0fac"
+  },
+  {
+    "file": "g1_04.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic natural documentary road safety training dataset image, single landscape dashcam frame from a stationary car, camera 1.6 metres high, Vietnamese residential street. Soft morning sunlight, cream parked passenger bus on the right. A child has just walked out from behind the left rear edge of the bus onto the crossing, now mostly visible but trailing forearm still hidden. The essential visual relationship is a child physically emerging from BEHIND the parked bus: the bus is between camera and part of the child's body. Child is on the ROAD crossing beside the bus corner, not standing on the sidewalk and not beside an open bus door. Calm supervised crossing with a crossing guard holding stopped traffic far behind; all vehicles stationary, ample clear distance, no incident. One ordinary sedan parked further away. Clear realistic silhouettes, correct proportions and wheels touching road. No collage, labels, bounding boxes, watermark or captions.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "364ecfd08ddce2c7e38cc10d6337123295cb6c4280faeb441c68c615aff8c43b"
+  },
+  {
+    "file": "g2_01.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. Hanoi street at night in heavy rain, adult crossing road, wet road reflections, bus and sedan. Distinct composition variant 1: straight road, subjects at medium distance. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "a573873bfa2dff37eb05b7e48881f09d7a2073e0a37bc5ecc55067af4724b19b"
+  },
+  {
+    "file": "g2_02.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. Hanoi street at night in heavy rain, adult crossing road, wet road reflections, bus and sedan. Distinct composition variant 2: gentle left bend, subjects nearer camera. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "d1ed4c39b2e78337513789db9e15ab11995ff2f50e103262fa2d537fab208314"
+  },
+  {
+    "file": "g2_03.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. Hanoi street at night in heavy rain, adult crossing road, wet road reflections, bus and sedan. Distinct composition variant 3: junction, subjects to right of road center. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "ad9e1a55058e32d7ff28fda9045a6e685659d3bd393e0d9fb42b225be77af704"
+  },
+  {
+    "file": "g2_04.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. Hanoi street at night in heavy rain, adult crossing road, wet road reflections, bus and sedan. Distinct composition variant 4: side street, subjects to left of road center. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "371fdbb71e953f7dbee066e423e2d0dc7879dafd043b6545425f51e2f80ebe44"
+  },
+  {
+    "file": "g3_01.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. narrow Vietnamese alley in daytime, parked sedan and van, pedestrians walking. Distinct composition variant 1: straight road, subjects at medium distance. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "3cedbad308889ef505e54abf5684aba565473964d350146e250948445d502bcd"
+  },
+  {
+    "file": "g3_02.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. narrow Vietnamese alley in daytime, parked sedan and van, pedestrians walking. Distinct composition variant 2: gentle left bend, subjects nearer camera. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "dd0c45ef814d166d816d15dfda67b0706ad34e61d5f8e9bad5afadc471f7e494"
+  },
+  {
+    "file": "g3_03.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. narrow Vietnamese alley in daytime, parked sedan and van, pedestrians walking. Distinct composition variant 3: junction, subjects to right of road center. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "1c5a9db6d5fb5b1c0b2aa39fed7b783753a4544243f90f910891ffd2f613ece2"
+  },
+  {
+    "file": "g3_04.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. narrow Vietnamese alley in daytime, parked sedan and van, pedestrians walking. Distinct composition variant 4: side street, subjects to left of road center. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "26f1b6bcb4666e7932fe6c872d6f46833f52afa7a0a1c0181cfa9bf3665db4f3"
+  },
+  {
+    "file": "g4_01.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. Vietnamese road in dense fog, bus and sedan ahead, adult on roadside. Distinct composition variant 1: straight road, subjects at medium distance. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "e2909eb1cfd76e309bbdd9ef482e2e53f3555ab9490bb61c2786eda3081e2f3d"
+  },
+  {
+    "file": "g4_02.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. Vietnamese road in dense fog, bus and sedan ahead, adult on roadside. Distinct composition variant 2: gentle left bend, subjects nearer camera. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "c3f4e042a726d0b8d2825b22514b7e939cb94221cd25411d657e91f50a88813e"
+  },
+  {
+    "file": "g4_03.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. Vietnamese road in dense fog, bus and sedan ahead, adult on roadside. Distinct composition variant 3: junction, subjects to right of road center. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "c703430bff9d3b7a48381fa5c9c8a5b13d53b388fec87bd250e298a57edccbd7"
+  },
+  {
+    "file": "g4_04.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. Vietnamese road in dense fog, bus and sedan ahead, adult on roadside. Distinct composition variant 4: side street, subjects to left of road center. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "99a06e44d0d709f5260ec84bf38d713c55687fdc4aafb5c5d190bf99607597c1"
+  },
+  {
+    "file": "g5_01.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. crowded Vietnamese urban street at rush hour, buses, cars, pedestrians crossing. Distinct composition variant 1: straight road, subjects at medium distance. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "39c02aeb63e17f27b3949baa7c9a679cd4f5388e0002f6b3ce9f3c3aa533d83f"
+  },
+  {
+    "file": "g5_02.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. crowded Vietnamese urban street at rush hour, buses, cars, pedestrians crossing. Distinct composition variant 2: gentle left bend, subjects nearer camera. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "f310be0cefa38495d03028bffd1fb3cf6bead2c006f95f38fce5243e8262ff15"
+  },
+  {
+    "file": "g5_03.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. crowded Vietnamese urban street at rush hour, buses, cars, pedestrians crossing. Distinct composition variant 3: junction, subjects to right of road center. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "2b715720a3b4c37f0688193090fee454f5adee11157daf19e0c0c3ae2c3c0f34"
+  },
+  {
+    "file": "g5_04.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Not exposed by tool",
+    "prompt": "Photorealistic single dashcam photograph, landscape 16:9, camera height 1.6m. crowded Vietnamese urban street at rush hour, buses, cars, pedestrians crossing. Distinct composition variant 4: side street, subjects to left of road center. Realistic Vietnamese streetscape, natural perspective and anatomically correct people. No collision, injury, captions, watermarks, bounding boxes or collage.",
+    "output_size": [
+      960,
+      540
+    ],
+    "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+    "original_size": [
+      1672,
+      941
+    ],
+    "sha256": "9a3b68f3f09bbb78e90f839264542f1fdc9ce69d1cc2a6ff9d1f30e9a9b47d35"
+  }
+]

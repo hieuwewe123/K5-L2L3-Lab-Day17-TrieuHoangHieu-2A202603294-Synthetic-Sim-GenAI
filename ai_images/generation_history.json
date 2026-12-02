@@ -1,0 +1,79 @@
+{
+  "generation_requests": 29,
+  "successful_images": 24,
+  "requests_rejected_without_image": 5,
+  "final_kept_images": 20,
+  "retired_images_for_scenario_mismatch": 4,
+  "discarded_images_for_severe_visual_defects": 0,
+  "note": "Four original G1 images replaced by four newly generated images. Failed requests do not count as generated images. Previous G1 PNGs are excluded from the submitted image directory.",
+  "retired_generations": [
+    {
+      "tool": "OpenAI built-in image_gen",
+      "model": "Not exposed by tool",
+      "prompt": "Single photorealistic dashcam dataset photo, landscape. Vietnamese residential school street, a stationary parked school minibus beside the sidewalk during school pickup. A schoolchild accompanied by an adult is visible just beyond the rear corner of the bus at the curb, preparing to cross at a marked crossing while all traffic is stopped. Calm ordinary safe supervised school pickup. Daylight, natural perspective, realistic anatomy, no text or annotations. Distinct street arrangement variant 1, overcast morning.",
+      "output_size": [
+        960,
+        540
+      ],
+      "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+      "original_size": [
+        1672,
+        941
+      ],
+      "sha256": "7230d963f7de1e476b5b3d175e42d6c94aa24fdd53ec4430b07bcca140dc032c",
+      "previous_submission_filename": "g1_01.png",
+      "disposition": "Replaced: child beside bus on sidewalk, occlusion/emergence not clear enough for G1."
+    },
+    {
+      "tool": "OpenAI built-in image_gen",
+      "model": "Not exposed by tool",
+      "prompt": "Single photorealistic dashcam dataset photo, landscape. Vietnamese residential school street, a stationary parked school minibus beside the sidewalk during school pickup. A schoolchild accompanied by an adult is visible just beyond the rear corner of the bus at the curb, preparing to cross at a marked crossing while all traffic is stopped. Calm ordinary safe supervised school pickup. Daylight, natural perspective, realistic anatomy, no text or annotations. Distinct street arrangement variant 2, late afternoon sunshine.",
+      "output_size": [
+        960,
+        540
+      ],
+      "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+      "original_size": [
+        1672,
+        941
+      ],
+      "sha256": "54c8b010459d90c97650811661be8931524d44fc98f4824d0ba40049374e3289",
+      "previous_submission_filename": "g1_02.png",
+      "disposition": "Replaced: child beside bus on sidewalk, occlusion/emergence not clear enough for G1."
+    },
+    {
+      "tool": "OpenAI built-in image_gen",
+      "model": "Not exposed by tool",
+      "prompt": "Single photorealistic dashcam dataset photo, landscape. Vietnamese residential school street, a stationary parked school minibus beside the sidewalk during school pickup. A schoolchild accompanied by an adult is visible just beyond the rear corner of the bus at the curb, preparing to cross at a marked crossing while all traffic is stopped. Calm ordinary safe supervised school pickup. Daylight, natural perspective, realistic anatomy, no text or annotations. Distinct street arrangement variant 3, shaded tree lined street.",
+      "output_size": [
+        960,
+        540
+      ],
+      "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+      "original_size": [
+        1672,
+        941
+      ],
+      "sha256": "641cbdb90d97591cdc0c896228e081359f76ebc5d3d33883b2f451d01959352c",
+      "previous_submission_filename": "g1_03.png",
+      "disposition": "Replaced: child beside bus on sidewalk, occlusion/emergence not clear enough for G1."
+    },
+    {
+      "tool": "OpenAI built-in image_gen",
+      "model": "Not exposed by tool",
+      "prompt": "Single photorealistic dashcam dataset photo, landscape. Vietnamese residential school street, a stationary parked school minibus beside the sidewalk during school pickup. A schoolchild accompanied by an adult is visible just beyond the rear corner of the bus at the curb, preparing to cross at a marked crossing while all traffic is stopped. Calm ordinary safe supervised school pickup. Daylight, natural perspective, realistic anatomy, no text or annotations. Distinct street arrangement variant 4, bright morning after rain.",
+      "output_size": [
+        960,
+        540
+      ],
+      "processing": "Resize full frame to 960x540 using Pillow LANCZOS; no crop or content edits.",
+      "original_size": [
+        1672,
+        941
+      ],
+      "sha256": "c0dbfa15dab1816f137b19ed4bffadf45449b8659127ea256306d0440cf1200b",
+      "previous_submission_filename": "g1_04.png",
+      "disposition": "Replaced: child beside bus on sidewalk, occlusion/emergence not clear enough for G1."
+    }
+  ]
+}
